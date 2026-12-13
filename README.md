@@ -15,15 +15,15 @@
 <!--START_SECTION:waka-->
 
 ```txt
-From: 07 January 2023 - To: 10 December 2026
+From: 07 January 2023 - To: 11 December 2026
 
-Total Time: 675 hrs 18 mins
+Total Time: 675 hrs 58 mins
 
-JavaScript        191 hrs 20 mins       >>>>>>>------------------   28.33 %
-Python            128 hrs 12 mins       >>>>>--------------------   18.98 %
-C                 81 hrs 4 mins         >>>----------------------   12.01 %
-C++               78 hrs 40 mins        >>>----------------------   11.65 %
-Java              59 hrs 2 mins         >>-----------------------   08.74 %
+JavaScript        191 hrs 20 mins       >>>>>>>------------------   28.31 %
+Python            128 hrs 39 mins       >>>>>--------------------   19.03 %
+C                 81 hrs 4 mins         >>>----------------------   11.99 %
+C++               78 hrs 40 mins        >>>----------------------   11.64 %
+Java              59 hrs 2 mins         >>-----------------------   08.73 %
 ```
 
 <!--END_SECTION:waka-->  
